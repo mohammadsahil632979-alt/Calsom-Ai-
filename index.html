@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calsom AI - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Calsom AI</h2>
+        </div>
+        <ul class="nav-links">
+            <li class="active"><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+            <li><a href="#" id="admin-btn"><i class="fas fa-user-shield"></i> Admin Panel</a></li>
+            <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+        <div class="credits-section">
+            <p>Daily Free Credits</p>
+            <div class="credit-badge"><i class="fas fa-coins"></i> <span id="credit-count">30</span> Left</div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="welcome-text">
+                <h1>Welcome to Calsom AI</h1>
+                <p>Your premium AI Assistant</p>
+            </div>
+            <div class="user-profile">
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </header>
+
+        <div class="dashboard-card">
+            <div class="card-header">
+                <h3><i class="fas fa-robot"></i> AI Chat Assistant</h3>
+                <div class="model-selector">
+                    <label for="models">Model: </label>
+                    <select id="models">
+                        <option value="deepseek-v3">DeepSeek Chat V3.2</option>
+                        <option value="gpt-4">GPT-4o Mini</option>
+                        <option value="calsom-pro">Calsom Pro Max</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="chat-box" id="chat-box">
+                <div class="message system-msg">Calsom AI is ready. How can I help you today?</div>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Ask Calsom AI anything...">
+                <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
